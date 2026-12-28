@@ -1,136 +1,62 @@
-## Hey <img src="https://raw.githubusercontent.com/parth-27/parth-27/master/Hi.gif" width="30px">, I'm [Rehan](https://github.com/rehanadi30) !!
+# Hi, I'm Rehan 👋
 
-</h2>
+**Software engineer for backend, cloud, and security.** I build services people have to be able to trust: government platforms, internet banking, and e-commerce, since 2021.
 
-<hr/>
+I currently work at **The Software Practice**, building authentication and backend services for a government client. I hold a Master of Information Technology (Cyber Security) from The University of Melbourne, as an LPDP scholar.
 
-## About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_talk-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/rehan-adi/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-See_my_work-222222?style=for-the-badge)](https://github.com/rehanadi30/cv-rehan/blob/main/Portfolio%20Rehan.md)
+[![CV](https://img.shields.io/badge/CV-Read-555555?style=for-the-badge)](https://github.com/rehanadi30/cv-rehan/blob/main/CV%20Rehan.md)
 
-Hey my name is Rehan Adi Satrya, I'm a final year Informatics Engineering student at Institut Teknologi Bandung. I am a Mobile Developer and a Website Developer. Looking forward to learn new skills and add them in the list.
+## Results I'm proud of
 
+- **Nearly 50% faster API responses** on an internet banking service for a major Indonesian bank
+- **50% lower operational costs** at Segari, by replacing inefficient backend modules
+- **99.9%+ availability for 130+ concurrent participants** on SLB's SCALE-UP 2025 hackathon platform, which I designed and built across frontend and backend
+- **Critical vulnerabilities fixed within 24 hours** through continuous security testing
 
-## Coding Profiles
-
-<a href="https://www.hackerrank.com/rehanadi30">
-  <img  alt="Rehan's Hackerrank Profile" width="35px" src="https://www.svgrepo.com/show/306171/hackerrank.svg" />
-</a>
-
-<hr/>
-
-## <strong>My Tech Stack</strong>
+## Things I've built
 
 <table>
-  <tbody>
-    <tr valign="top">
-      <td width="25%" align="center">
-        <span><strong>Android Studio</strong></span><br><br><br>
-        <img height="64px" src="https://cdn.svgporn.com/logos/android-icon.svg">
-      </td>
-      <td width="25%" align="center">
-        <span><strong>Flutter</strong></span><br><br><br>
-        <img height="64px" src="https://cdn.svgporn.com/logos/flutter.svg">
-      </td>
-      <td width="25%" align="center">
-        <span><strong>Unity</strong></span><br><br><br>
-        <img height="64px" src="https://cdn.svgporn.com/logos/unity.svg">
-      </td>
-      <td width="25%" align="center">
-        <span><strong>React</strong>
-        </span><br><br><br>
-        <img height="64px" src="https://cdn4.iconfinder.com/data/icons/logos-3/600/React.js_logo-512.png">
-      </td>
-    </tr>
-    <tr valign="top">
-      <td width="25%" align="center">
-        <span><strong>Python</strong>
-        </span><br><br><br>
-        <img height="64px" src="https://cdn4.iconfinder.com/data/icons/logos-and-brands/512/267_Python_logo-128.png">
-      </td>
-      <td width="25%" align="center">
-        <span><strong>Firebase</strong>
-        </span><br><br><br>
-        <img height="64px" src="https://cdn.svgporn.com/logos/firebase.svg">
-      </td>
-      <td width="25%" align="center">
-        <span><strong>Git</strong></span><br><br><br>
-        <img height="64px" src="https://cdn.svgporn.com/logos/git-icon.svg">
-      </td>
-      <td width="25%" align="center">
-        <span><strong>Visual Studio</strong></span><br><br><br>
-        <img height="64px" src="https://cdn.svgporn.com/logos/visual-studio.svg">
-      </td>
-    </tr>
-    <tr valign="top">
-      <td width="25%" align="center">
-        <span><strong>Wordpress</strong></span><br><br><br>
-        <img height="64px" src="https://cdn.svgporn.com/logos/wordpress-icon.svg">
-      </td>
-      <td width="25%" align="center">
-        <span><strong>Java</strong></span><br><br><br>
-        <img height="64px" src="https://www.vectorlogo.zone/logos/java/java-ar21.svg">
-      </td>
-      <td width="25%" align="center">
-        <span><strong>MySql</strong></span><br><br><br>
-        <img height="64px" src="https://www.vectorlogo.zone/logos/mysql/mysql-ar21.svg">
-      </td>
-      <td width="25%" align="center">
-        <span><strong>AWS</strong></span><br><br><br>
-        <img height="64px" src="https://cdn.svgporn.com/logos/aws.svg">
-      </td>
-    </tr>
-  </tbody>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="images/rehanqui.gif" alt="RehanQUI stepping through a quantum circuit" width="100%"><br>
+      <b>RehanQUI</b><br>
+      A quantum computing workspace. I wrote its simulator, which runs up to 20 qubits in the browser.<br>
+      <sub>TypeScript · Next.js · FastAPI · Qiskit</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="images/social-pong.jpg" alt="Social Pong rally in the Grand Arena" width="100%"><br>
+      <b>Social Pong</b><br>
+      Multiplayer 3D table tennis for web, Windows, and Android. Your phone can be the racket.<br>
+      <sub>Three.js · Node.js · WebSocket · Redis</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="images/owlphabet.jpg" alt="Owlphabet game menu" width="100%"><br>
+      <b>Owlphabet</b> 🏆<br>
+      Learning games for early dyslexia detection. Most Aesthetic Solution and Top 5, 2025 FEIT Hackathon Festival.<br>
+      <sub>React · WebGazer.js · Web Speech API · Firebase</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="images/premiere-padel.jpg" alt="Premiere Padel homepage" width="100%"><br>
+      <b><a href="https://premierepadel.com">Premiere Padel</a></b><br>
+      An editorial-style website for a padel brand in Jakarta. I built the frontend as part of a team.<br>
+      <sub>Next.js · Tailwind CSS · Strapi · Cloudflare Workers</sub>
+    </td>
+  </tr>
 </table>
-<hr>
 
-<h1 align="center">
-✨ Where you can find me ✨
-  
-  <!-- https://img.shields.io/badge/Linkedin-Parth Patel-blue&?style=social&logo=linkedin -->
+## What I work with
 
-  <!-- https://img.shields.io/badge/Github-Parth%20Patel-black&?style=social&logo=Github -->
-
-  <!-- https://img.shields.io/badge/Facebook-Parth%20Patel-darkblue&?style=social&logo=Facebook -->
-
-  <!-- https://img.shields.io/badge/Instagram-parth.__.27-red&?style=social&logo=Instagram -->
-
-  <!-- https://img.shields.io/badge/Twitter-Parth%20Patel-blue&?style=social&logo=Twitter -->
-
-<p align="center">
-  <br/>
-  <a href="https://www.linkedin.com/in/rehan-adi/">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white">
-  </a>
-  
-  <a href="https://github.com/rehanadi30">
-    <img src="https://img.shields.io/badge/Github-%230A0A0A.svg?&style=flat-square&logo=Github&logoColor=white">  
-  </a>
-
-
-  <br/>
-  <!-- <a href="https://www.facebook.com/profile.php?id=100026103873514">
-    <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?&style=flat-square&logo=facebook&logoColor=white">  
-  </a> -->
- 
-  <a href="https://www.instagram.com/rehanadi30/">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?&style=flat-square&logo=instagram&logoColor=white">
-  </a>
-
-  <a href="https://twitter.com/rehanadi30">
-    <img src="https://img.shields.io/badge/twitter-%230077D4.svg?&style=flat-square&logo=twitter&logoColor=white">
-  </a>
-</p>
-</h1>
-
-<div align = "center">
-
-![Rehan's Github Status](https://github-readme-stats.vercel.app/api?username=rehanadi30&show_icons=true&title_color=3793c4&icon_color=ffbb00&text_color=ffffff&bg_color=000000)
-
-<hr>
-
-</div>
-
-<h3 align = "center">Terima Kasih! -- Thank You!</h3>
-
+| | |
+|---|---|
+| **Backend** | Java (Spring Boot), Python (FastAPI, Flask), Node.js, Go |
+| **Web & mobile** | TypeScript, React, Next.js, Angular, React Native, Android, Flutter |
+| **Data & cloud** | PostgreSQL, MySQL, Redis, Qdrant, AWS, GCP, Cloudflare |
+| **Security** | OAuth/OIDC, JWT, SonarQube, Fortify, Splunk, penetration testing |
 
 ---
-<!-- ⭐️ From [Parth Patel](https://github.com/parth-27)  -->
+
+Need someone who can build the service and secure it? **[Message me on LinkedIn](https://www.linkedin.com/in/rehan-adi/).**
