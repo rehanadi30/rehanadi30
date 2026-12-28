@@ -14,6 +14,7 @@ I currently work at **The Software Practice**, building authentication and backe
 - **50% lower operational costs** at Segari, by replacing inefficient backend modules
 - **99.9%+ availability for 130+ concurrent participants** on SLB's SCALE-UP 2025 hackathon platform, which I designed and built across frontend and backend
 - **Critical vulnerabilities fixed within 24 hours** through continuous security testing
+- **National Finalist, Group of Eight Datathon**, for detecting anomalies in financial transactions
 
 ## Things I've built
 
@@ -56,6 +57,7 @@ I currently work at **The Software Practice**, building authentication and backe
 | **Web & mobile** | TypeScript, React, Next.js, Angular, React Native, Android, Flutter |
 | **Data & cloud** | PostgreSQL, MySQL, Redis, Qdrant, AWS, GCP, Cloudflare |
 | **Security** | OAuth/OIDC, JWT, SonarQube, Fortify, Splunk, penetration testing |
+| **Certifications** | Microsoft Certified: Azure Fundamentals (AZ-900), Azure AI Fundamentals (AI-900) |
 
 ---
 
