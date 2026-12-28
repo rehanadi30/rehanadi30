@@ -51,13 +51,13 @@ I currently work at **The Software Practice**, building authentication and backe
 
 ## What I work with
 
-| | |
-|---|---|
-| **Backend** | Java (Spring Boot), Python (FastAPI, Flask), Node.js, Go |
-| **Web & mobile** | TypeScript, React, Next.js, Angular, React Native, Android, Flutter |
-| **Data & cloud** | PostgreSQL, MySQL, Redis, Qdrant, AWS, GCP, Cloudflare |
-| **Security** | OAuth/OIDC, JWT, SonarQube, Fortify, Splunk, penetration testing |
-| **Certifications** | Microsoft Certified: Azure Fundamentals (AZ-900), Azure AI Fundamentals (AI-900) |
+<table>
+  <tr><td><b>Backend</b></td><td>Java (Spring Boot), Python (FastAPI, Flask), Node.js, Go</td></tr>
+  <tr><td><b>Web &amp; mobile</b></td><td>TypeScript, React, Next.js, Angular, React Native, Android, Flutter</td></tr>
+  <tr><td><b>Data &amp; cloud</b></td><td>PostgreSQL, MySQL, Redis, Qdrant, AWS, GCP, Cloudflare</td></tr>
+  <tr><td><b>Security</b></td><td>OAuth/OIDC, JWT, SonarQube, Fortify, Splunk, penetration testing</td></tr>
+  <tr><td><b>Certifications</b></td><td>Microsoft Certified: Azure Fundamentals (AZ-900), Azure AI Fundamentals (AI-900)</td></tr>
+</table>
 
 ---
 
