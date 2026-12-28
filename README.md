@@ -35,7 +35,7 @@ I currently work at **The Software Practice**, building authentication and backe
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="images/owlphabet.jpg" alt="Owlphabet game menu" width="100%"><br>
+      <img src="images/owlphabet.jpg" alt="Owlphabet start screen and rhyming game" width="100%"><br>
       <b>Owlphabet</b> 🏆<br>
       Learning games for early dyslexia detection. Most Aesthetic Solution and Top 5, 2025 FEIT Hackathon Festival.<br>
       <sub>React · WebGazer.js · Web Speech API · Firebase</sub>
