@@ -4,9 +4,10 @@
 
 I currently work at **The Software Practice**, building authentication and backend services for a government client. I hold a Master of Information Technology (Cyber Security) from The University of Melbourne, as an LPDP scholar.
 
+[![Website](https://img.shields.io/badge/Website-rehanadi.com-D9480F?style=for-the-badge)](https://rehanadi.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_talk-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/rehan-adi/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-See_my_work-222222?style=for-the-badge)](https://github.com/rehanadi30/cv-rehan/blob/main/Portfolio%20Rehan.md)
-[![CV](https://img.shields.io/badge/CV-Read-555555?style=for-the-badge)](https://github.com/rehanadi30/cv-rehan/blob/main/CV%20Rehan.md)
+[![Portfolio](https://img.shields.io/badge/Portfolio-See_my_work-222222?style=for-the-badge)](https://rehanadi.com/portfolio.pdf)
+[![CV](https://img.shields.io/badge/CV-Read-555555?style=for-the-badge)](https://rehanadi.com/cv.pdf)
 
 ## Results I'm proud of
 
