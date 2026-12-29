@@ -2,7 +2,7 @@
 
 **Software engineer for backend, cloud, and security.** I build services people have to be able to trust: government platforms, internet banking, and e-commerce, since 2021.
 
-I currently work at **The Software Practice**, building authentication and backend services for a government client. I hold a Master of Information Technology (Cyber Security) from The University of Melbourne, as an LPDP scholar.
+I currently work at **The Software Practice**, building backend services for a government client. I hold a Master of Information Technology (Cyber Security) from The University of Melbourne, as an LPDP scholar.
 
 [![Website](https://img.shields.io/badge/Website-rehanadi.com-D9480F?style=for-the-badge)](https://rehanadi.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_talk-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/rehan-adi/)
