@@ -22,7 +22,7 @@ I currently work at **The Software Practice**, building authentication and backe
   <tr>
     <td width="50%" valign="top">
       <img src="images/rehanqui.gif" alt="RehanQUI stepping through a quantum circuit" width="100%"><br>
-      <b>RehanQUI</b><br>
+      <b><a href="https://rehanqui.rehanadi.com">RehanQUI</a></b><br>
       A quantum computing workspace. I wrote its simulator, which runs up to 20 qubits in the browser.<br>
       <sub>TypeScript · Next.js · FastAPI · Qiskit</sub>
     </td>
